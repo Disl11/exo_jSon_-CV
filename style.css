@@ -1,0 +1,68 @@
+.cv-container {
+  display: flex;
+  max-width: 900px;
+  margin: 40px auto;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: sans-serif;
+}
+
+.cv-left {
+  background-color: #f5f0e8;
+  padding: 20px;
+  width: 35%;
+  box-sizing: border-box;
+}
+
+.cv-right {
+  background-color: white;
+  padding: 30px;
+  width: 65%;
+  box-sizing: border-box;
+}
+
+.cv-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+  border: 3px solid #ddd;
+}
+
+.cv-info-list {
+  list-style: none;
+  padding: 0;
+  font-size: 0.9em;
+  color: #333;
+}
+
+.cv-info-list li {
+  margin-bottom: 10px;
+}
+
+.cv-section {
+  margin-top: 20px;
+}
+
+.cv-section h3 {
+  color: #a28d6f;
+  margin-bottom: 5px;
+}
+
+.cv-name-block h1 {
+  font-size: 2em;
+}
+
+.cv-name-block h2 {
+  font-weight: normal;
+  color: #888;
+  margin-top: 5px;
+}
+
+.cv-description {
+  margin-top: 20px;
+  font-size: 1em;
+  color: #444;
+}

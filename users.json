@@ -1,0 +1,635 @@
+[
+  {
+    "nom": "Bali",
+    "prenom": "Eszter",
+    "age": 24,
+    "profession": "Développeur web",
+    "estActif": true,
+    "contacts": {
+      "email": "eszter.bali@mail.com",
+      "tel": "06 83 74 98 61",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/balieszter",
+        "github": "https://github.com/balieszter"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Licence Informatique",
+        "annee_obtention": 2021,
+        "etablissement": {
+          "nom": "Université de Lille",
+          "ville": "Lille",
+          "type": "Université"
+        }
+      },
+      {
+        "intitule": "BTS SIO",
+        "annee_obtention": 2019,
+        "etablissement": {
+          "nom": "Lycée Turgot",
+          "ville": "Paris",
+          "type": "Lycée"
+        }
+      }
+    ],
+    "competences": ["html", "css", "javascript", "php", "flutter"],
+    "outils": ["git", "docker", "trello"],
+    "notes": {
+      "html": 17,
+      "css": 13,
+      "javascript": 16,
+      "react": 14,
+      "php": 12,
+      "flutter": 15
+    },
+    "hobbies": ["voyage", "musique", "cinéma"],
+    "projets": [
+      {
+        "titre": "Projet 1 de bali",
+        "technos": ["react", "api"],
+        "annee": 2022,
+        "en_ligne": false
+      },
+      {
+        "titre": "Projet 2 de bali",
+        "technos": ["php", "mysql"],
+        "annee": 2024,
+        "en_ligne": true
+      }
+    ]
+  },
+  {
+    "nom": "Kader",
+    "prenom": "Ludovic",
+    "age": 27,
+    "profession": "UX Designer",
+    "estActif": false,
+    "contacts": {
+      "email": "ludovic.kader@mail.com",
+      "tel": "06 71 42 95 38",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/ludovickader",
+        "github": "https://github.com/ludovickader"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "BUT MMI",
+        "annee_obtention": 2020,
+        "etablissement": {
+          "nom": "IUT de Lyon",
+          "ville": "Lyon",
+          "type": "IUT"
+        }
+      }
+    ],
+    "competences": ["css", "javascript", "react", "php"],
+    "outils": ["trello"],
+    "notes": {
+      "html": 13,
+      "css": 15,
+      "javascript": 14,
+      "react": 17,
+      "php": 11,
+      "flutter": 16
+    },
+    "hobbies": ["jeux vidéo", "dessin", "cinéma"],
+    "projets": [
+      {
+        "titre": "Projet 1 de ludovic",
+        "technos": ["flutter", "firebase"],
+        "annee": 2023,
+        "en_ligne": false
+      }
+    ]
+  },
+  {
+    "nom": "Bellin",
+    "prenom": "Jordan",
+    "age": 22,
+    "profession": "Développeur back-end",
+    "estActif": true,
+    "contacts": {
+      "email": "bellin.jordan@mail.com",
+      "tel": "06 29 83 17 66",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/bellinjordan",
+        "github": "https://github.com/bellinjordan"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "BTS SIO",
+        "annee_obtention": 2022,
+        "etablissement": {
+          "nom": "Université de Strasbourg",
+          "ville": "Strasbourg",
+          "type": "Université"
+        }
+      }
+    ],
+    "competences": ["html", "css", "javascript", "react", "php", "flutter"],
+    "outils": ["git", "docker"],
+    "notes": {
+      "html": 12,
+      "css": 14,
+      "javascript": 15,
+      "react": 16,
+      "php": 13,
+      "flutter": 14
+    },
+    "hobbies": ["musique", "lecture", "voyage"],
+    "projets": [
+      {
+        "titre": "Projet 1 de bellin",
+        "technos": ["javascript", "nodejs"],
+        "annee": 2023,
+        "en_ligne": true
+      }
+    ]
+  },
+  {
+    "nom": "Muller",
+    "prenom": "Valentin",
+    "age": 28,
+    "profession": "Développeur full-stack",
+    "estActif": true,
+    "contacts": {
+      "email": "valentin.muller@mail.com",
+      "tel": "06 51 27 83 44",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/valentinmuller",
+        "github": "https://github.com/valentinmuller"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Licence Pro Web",
+        "annee_obtention": 2021,
+        "etablissement": {
+          "nom": "Université de Bordeaux",
+          "ville": "Bordeaux",
+          "type": "Université"
+        }
+      },
+      {
+        "intitule": "DUT Informatique",
+        "annee_obtention": 2019,
+        "etablissement": {
+          "nom": "IUT de Lyon",
+          "ville": "Lyon",
+          "type": "IUT"
+        }
+      }
+    ],
+    "competences": ["html", "css", "javascript", "react"],
+    "outils": ["git", "trello"],
+    "notes": {
+      "html": 16,
+      "css": 15,
+      "javascript": 17,
+      "react": 16,
+      "php": 10,
+      "flutter": 12
+    },
+    "hobbies": ["sport", "voyage", "jeux vidéo"],
+    "projets": [
+      {
+        "titre": "Projet 1 de valentin",
+        "technos": ["php", "mysql"],
+        "annee": 2023,
+        "en_ligne": true
+      },
+      {
+        "titre": "Projet 2 de valentin",
+        "technos": ["html", "css", "javascript"],
+        "annee": 2024,
+        "en_ligne": false
+      }
+    ]
+  },
+  {
+    "nom": "Careire",
+    "prenom": "Damien",
+    "age": 30,
+    "profession": "Développeur mobile",
+    "estActif": false,
+    "contacts": {
+      "email": "damien.careire@mail.com",
+      "tel": "06 98 74 61 22",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/damiencareire",
+        "github": "https://github.com/damiencareire"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Master Dev Web",
+        "annee_obtention": 2023,
+        "etablissement": {
+          "nom": "Université de Strasbourg",
+          "ville": "Strasbourg",
+          "type": "Université"
+        }
+      }
+    ],
+    "competences": ["javascript", "react", "php", "flutter"],
+    "outils": ["docker", "git"],
+    "notes": {
+      "html": 14,
+      "css": 13,
+      "javascript": 16,
+      "react": 15,
+      "php": 14,
+      "flutter": 13
+    },
+    "hobbies": ["lecture", "cinéma", "musique"],
+    "projets": [
+      {
+        "titre": "Projet 1 de damien",
+        "technos": ["flutter", "api"],
+        "annee": 2024,
+        "en_ligne": false
+      }
+    ]
+  },
+  {
+    "nom": "Dijou",
+    "prenom": "Chloe",
+    "age": 23,
+    "profession": "Intégrateur web",
+    "estActif": true,
+    "contacts": {
+      "email": "chloe.dijou@mail.com",
+      "tel": "06 45 92 78 13",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/chloedijou",
+        "github": "https://github.com/chloedijou"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Licence Multimédia",
+        "annee_obtention": 2022,
+        "etablissement": {
+          "nom": "Université de Lille",
+          "ville": "Lille",
+          "type": "Université"
+        }
+      },
+      {
+        "intitule": "BTS SIO",
+        "annee_obtention": 2020,
+        "etablissement": {
+          "nom": "Lycée Turgot",
+          "ville": "Paris",
+          "type": "Lycée"
+        }
+      }
+    ],
+    "competences": ["html", "css", "javascript", "php"],
+    "outils": ["git", "trello"],
+    "notes": {
+      "html": 15,
+      "css": 14,
+      "react": 12,
+      "php": 14,
+      "flutter": 11
+    },
+    "hobbies": ["cinéma", "musique", "voyage"],
+    "projets": [
+      {
+        "titre": "Projet 1 de chloe",
+        "technos": ["html", "css", "javascript"],
+        "annee": 2023,
+        "en_ligne": true
+      }
+    ]
+  },
+  {
+    "nom": "De bressy",
+    "prenom": "Nicolas",
+    "age": 27,
+    "profession": "Développeur full-stack",
+    "estActif": true,
+    "contacts": {
+      "email": "nocolas.debressy@mail.com",
+      "tel": "06 84 23 17 47",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/nocolasdebressy",
+        "github": "https://github.com/nocolasdebressy"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Licence Pro Web",
+        "annee_obtention": 2021,
+        "etablissement": {
+          "nom": "Université de Bordeaux",
+          "ville": "Bordeaux",
+          "type": "Université"
+        }
+      }
+    ],
+    "competences": ["html", "css", "javascript", "react"],
+    "outils": ["git", "docker", "trello"],
+    "notes": {
+      "html": 14,
+      "css": 16,
+      "javascript": 15,
+      "react": 16,
+      "php": 12,
+      "flutter": 13
+    },
+    "hobbies": ["musique", "cinéma", "sport"],
+    "projets": [
+      {
+        "titre": "Projet 1 de nocolas",
+        "technos": ["react", "api"],
+        "annee": 2023,
+        "en_ligne": true
+      }
+    ]
+  },
+  {
+    "nom": "David miranda",
+    "prenom": "Joao",
+    "age": 29,
+    "profession": "Développeur mobile",
+    "estActif": true,
+    "contacts": {
+      "email": "joao.david@mail.com",
+      "tel": "06 78 91 22 33",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/joaodavid",
+        "github": "https://github.com/joaodavid"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Master Mobile",
+        "annee_obtention": 2023,
+        "etablissement": {
+          "nom": "Université de Strasbourg",
+          "ville": "Strasbourg",
+          "type": "Université"
+        }
+      }
+    ],
+    "competences": ["javascript", "react", "flutter"],
+    "outils": ["git", "docker"],
+    "notes": {
+      "html": 13,
+      "css": 12,
+      "javascript": 17,
+      "react": 16,
+      "php": 10,
+      "flutter": 18
+    },
+    "hobbies": ["jeux vidéo", "sport", "lecture"],
+    "projets": [
+      {
+        "titre": "Projet 1 de joao",
+        "technos": ["flutter", "firebase"],
+        "annee": 2024,
+        "en_ligne": false
+      }
+    ]
+  },
+  {
+    "nom": "Marzoian",
+    "prenom": "Lolita",
+    "age": 24,
+    "profession": "Designer UI",
+    "estActif": false,
+    "contacts": {
+      "email": "lolita.marzoian@mail.com",
+      "tel": "06 91 23 45 67",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/lolitamarzoian",
+        "github": "https://github.com/lolitamarzoian"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Licence Design",
+        "annee_obtention": 2021,
+        "etablissement": {
+          "nom": "Université de Bordeaux",
+          "ville": "Bordeaux",
+          "type": "Université"
+        }
+      },
+      {
+        "intitule": "BTS Design Graphique",
+        "annee_obtention": 2019,
+        "etablissement": {
+          "nom": "Lycée Saint-Exupéry",
+          "ville": "Lyon",
+          "type": "Lycée"
+        }
+      }
+    ],
+    "competences": ["html", "css", "javascript"],
+    "outils": ["trello"],
+    "notes": {
+      "html": 14,
+      "css": 15,
+      "javascript": 13,
+      "react": 11,
+      "php": 10,
+      "flutter": 12
+    },
+    "hobbies": ["dessin", "musique", "voyage"],
+    "projets": [
+      {
+        "titre": "Projet 1 de lolita",
+        "technos": ["html", "css"],
+        "annee": 2023,
+        "en_ligne": true
+      }
+    ]
+  },
+  {
+    "nom": "Ounoughi",
+    "prenom": "Carla",
+    "age": 26,
+    "profession": "Développeur front-end",
+    "estActif": true,
+    "contacts": {
+      "email": "carla.ounoughi@mail.com",
+      "tel": "06 54 32 18 76",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/carlaounoughi",
+        "github": "https://github.com/carlaounoughi"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Licence Pro Web",
+        "annee_obtention": 2022,
+        "etablissement": {
+          "nom": "Université de Lille",
+          "ville": "Lille",
+          "type": "Université"
+        }
+      }
+    ],
+    "competences": ["html", "css", "javascript", "react"],
+    "outils": ["git", "trello"],
+    "notes": {
+      "html": 16,
+      "css": 17,
+      "javascript": 18,
+      "react": 17,
+      "php": 11,
+      "flutter": 13
+    },
+    "hobbies": ["cinéma", "sport", "musique"],
+    "projets": [
+      {
+        "titre": "Projet 1 de carla",
+        "technos": ["react", "api"],
+        "annee": 2023,
+        "en_ligne": true
+      }
+    ]
+  },
+  {
+    "nom": "Molière",
+    "prenom": "Elodie",
+    "age": 25,
+    "profession": "Développeur back-end",
+    "estActif": false,
+    "contacts": {
+      "email": "elodie.moliere@mail.com",
+      "tel": "06 43 21 65 78",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/elodiemoliere",
+        "github": "https://github.com/elodiemoliere"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Master Informatique",
+        "annee_obtention": 2023,
+        "etablissement": {
+          "nom": "Université de Strasbourg",
+          "ville": "Strasbourg",
+          "type": "Université"
+        }
+      }
+    ],
+    "competences": ["php", "javascript", "react", "docker"],
+    "outils": ["git", "docker", "trello"],
+    "notes": {
+      "html": 12,
+      "css": 13,
+      "javascript": 14,
+      "react": 15,
+      "php": 16,
+      "flutter": 12
+    },
+    "hobbies": ["lecture", "musique", "cinéma"],
+    "projets": [
+      {
+        "titre": "Projet 1 d'elodie",
+        "technos": ["php", "mysql"],
+        "annee": 2023,
+        "en_ligne": false
+      }
+    ]
+  },
+
+ {
+    "nom": "Farnier",
+    "prenom": "Brian",
+    "age": 31,
+    "profession": "Tailleur de pierre",
+    "estActif": false,
+    "contacts": {
+      "email": "Brian.farnier@mail.com",
+      "tel": "06 43 21 65 78",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/elodiemoliere",
+        "github": "https://github.com/elodiemoliere"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Master Informatique",
+        "annee_obtention": 2023,
+        "etablissement": {
+          "nom": "université marseille",
+          "ville": "arles",
+          "type": "Université"
+        }
+      }
+    ],
+    "competences": ["java", "javascript", "react", "docker"],
+    "outils": ["git", "docker", "trello"],
+    "notes": {
+      "html": 12,
+      "css": 13,
+      "javascript": 14,
+      "react": 15,
+      "php": 16,
+      "flutter": 12
+    },
+    "hobbies": ["break", "musique", "badminton"],
+    "projets": [
+      {
+        "titre": "Projet 1 brian",
+        "technos": ["php", "mysql"],
+        "annee": 2023,
+        "en_ligne": false
+      }
+    ]
+  },
+  {
+    "nom": "Pierre",
+    "prenom": "Billoto",
+    "age": 31,
+    "profession": "Chaudronier",
+    "estActif": false,
+    "contacts": {
+      "email": "pierre.billoto@mail.com",
+      "tel": "06 43 21 65 45",
+      "reseaux": {
+        "linkedin": "https://linkedin.com/in/pierrebillito",
+        "github": "https://github.com/pierrebillito"
+      }
+    },
+    "diplomes": [
+      {
+        "intitule": "Master chaudronier",
+        "annee_obtention": 2023,
+        "etablissement": {
+          "nom": "université bordeaux",
+          "ville": "bordeaux",
+          "type": "Université"
+        }
+      }
+    ],
+    "competences": ["php", "javascript", "react", "docker"],
+    "outils": ["git", "docker", "trello"],
+    "notes": {
+      "html": 12,
+      "css": 13,
+      "javascript": 14,
+      "react": 15,
+      "php": 16,
+      "flutter": 12
+    },
+    "hobbies": ["rappeur", "musique", "cinéma"],
+    "projets": [
+      {
+        "titre": "Projet 1 de pierre",
+        "technos": ["php", "mysql"],
+        "annee": 2023,
+        "en_ligne": false
+      }
+    ]
+  }
+]
